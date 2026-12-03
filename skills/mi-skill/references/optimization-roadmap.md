@@ -1,7 +1,6 @@
 # 三框架分析体系 · 优化路线图
 
 > 更新于 2026-07-13，基于多次三框架分析实际运行反馈。
-> 完整版本见 E:\Document\youhua\三框架分析优化报告.md
 
 ## 当前体系结构
 
@@ -42,7 +41,7 @@ K线(腾讯API)             serenity-perspective       PDF 报告
 - 脚本：`~/.hermes/scripts/market_snapshot.py`（no_agent cron，15:05）
 - 采集：7指数（上证/深成/创业板/科创50/沪深300/国证2000/中证1000）+ 8热股 + 成交额
 - 产出：`~/.hermes/data/market_snapshots/YYYY-MM-DD.json`
-- cron: `7c70d6eea4fa`，交易日 15:05
+- cron: `<CRON_JOB_ID>`，交易日 15:05
 
 ### ✅ P1 · 持仓自动化监控（已完成）
 
@@ -50,7 +49,7 @@ K线(腾讯API)             serenity-perspective       PDF 报告
 - 持仓：中科曙光(90.13/100股)、海康威视(33.84/300股)、双环传动(42.36/300股)、江苏雷利(30.72/400股)，总仓位40%
 - 输出：表格（现价/成本/涨跌/浮亏%/浮亏¥/止损）+ 总投入/市值/浮盈
 - 状态文件：`~/.hermes/data/portfolio/current.json`
-- cron: `fec5a277200a`，交易日 15:10
+- cron: `<CRON_JOB_ID>`，交易日 15:10
 
 ### ✅ P2 · 盘前策略准备（已完成）
 

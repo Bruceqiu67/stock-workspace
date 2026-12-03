@@ -4,7 +4,7 @@
 
 ```
 ~/.hermes/data/
-├── market_snapshots/        # 收盘快照（cron 7c70d6eea4fa, 15:05）
+├── market_snapshots/        # 收盘快照（cron <CRON_JOB_ID>, 15:05）
 │   ├── 2026-07-13.json      # 7指数 + 8热股 + 成交额
 │   └── ...
 ├── predictions/             # 预判记录
@@ -13,7 +13,7 @@
 │   │   └── ...
 │   └── 工具：仓库 scripts/prediction_tracker.py（record/review/report/list）
 └── portfolio/               # 持仓状态
-    └── current.json         # 当前持仓（cron fec5a277200a, 15:10 更新）
+    └── current.json         # 当前持仓（cron <CRON_JOB_ID>, 15:10 更新）
 ```
 
 ## 读取优先级

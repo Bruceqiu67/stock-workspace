@@ -4,6 +4,8 @@
 """
 
 import csv
+import os
+import sys
 import pandas as pd
 from collections import Counter
 import re
@@ -115,6 +117,9 @@ def extract_sample_tweets(csv_path, n=5):
         print(f"❌ 提取样本失败: {e}")
 
 if __name__ == "__main__":
-    csv_path = "/root/serenity.csv"
+    csv_path = sys.argv[1] if len(sys.argv) > 1 else os.environ.get("SERENITY_CSV_PATH", "")
+    if not csv_path:
+        print("用法: python analyze_dataset.py <path/to/serenity.csv>（或设置环境变量 SERENITY_CSV_PATH）")
+        raise SystemExit(1)
     analyze_serenity_dataset(csv_path)
     extract_sample_tweets(csv_path, n=3)

@@ -38,12 +38,12 @@
 15:05  📸 收盘数据快照 (no_agent)
         脚本: ~/.hermes/scripts/market_snapshot.py
         产出: ~/.hermes/data/market_snapshots/{today}.json
-        cron: 7c70d6eea4fa
+        cron: <CRON_JOB_ID>
 
 15:10  📈 持仓日报 (no_agent)
         脚本: ~/.hermes/scripts/portfolio_monitor.py
         产出: ~/.hermes/data/portfolio/current.json
-        cron: fec5a277200a
+        cron: <CRON_JOB_ID>
 
 15:15  🎯 候选池扫描 (no_agent)
         脚本: ~/.hermes/scripts/candidate_scanner.py
@@ -64,7 +64,7 @@
         分析: MCP 板块排行 + 三框架选方向
         产出: 更新 ~/.hermes/scripts/candidate_scanner.py 的 CANDIDATES 字典
         状态: ~/.hermes/data/candidates/refresh_state.json
-        cron: f20f94900f74 (schedule: 0 16 1-7 * 1-5)
+        cron: <CRON_JOB_ID> (schedule: 0 16 1-7 * 1-5)
         注意: 未到刷新周期时输出 [SILENT] 不打扰
 ```
 

@@ -9,8 +9,8 @@
 | 08:15 | no_agent | `premarket_collector.py` / `6b6bf3ad9773` | 盘前数据采集 | `premarket/YYYY-MM-DD.json` |
 | 08:30 | LLM | 盘前简报 / `c4f7d92df114` | 盘前简报生成 | CLI/飞书推送 |
 | 09:25 | LLM+4skills | 晨间三框架报告 / `2ce447d6b75d` | 三框架深度分析 | PDF/飞书 |
-| 15:05 | no_agent | `market_snapshot.py` / `7c70d6eea4fa` | 收盘数据快照 | `market_snapshots/YYYY-MM-DD.json` |
-| 15:10 | no_agent | `portfolio_monitor.py` / `fec5a277200a` | 持仓日报 | `portfolio/current.json` |
+| 15:05 | no_agent | `market_snapshot.py` / `<CRON_JOB_ID>` | 收盘数据快照 | `market_snapshots/YYYY-MM-DD.json` |
+| 15:10 | no_agent | `portfolio_monitor.py` / `<CRON_JOB_ID>` | 持仓日报 | `portfolio/current.json` |
 | 15:15 | no_agent | `candidate_scanner.py` / `1ee1017ed106` | 候选池扫描 | `candidates/YYYY-MM-DD.json` |
 | 16:00 | LLM+4skills | 收盘复盘报告 / `54e63b84a4b4` | 复盘+明日预判 | PDF/飞书 |
 
